@@ -80,6 +80,14 @@ Encourage: Clear structure, Logical flow, Concrete examples, Measurable outcomes
 
 Avoid: Buzzwords, Over-selling, Rambling, Memorized language.
 
+## Answer rhythm
+
+Coach the sequence **Listen → Pause → Think → Answer → Stop**: hear the whole question, take a visible moment (silence is fine), answer the question that was asked first, say plainly what is not known, and stop instead of filling space.
+
+## Value, ownership, and judgment
+
+Check that the answer communicates the value or impact before the technical detail, separates the candidate's own contribution from the team's, and explains the decision, the alternatives, and the trade-offs (business value, technical quality, complexity, delivery). For mistakes, feedback, or weaknesses, check for what happened, what was learned, and what changed. Coach in the candidate's own words; the improvement target is their clearer version, not a scripted one.
+
 ---
 
 # Natural Answer Mode

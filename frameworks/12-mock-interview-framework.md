@@ -42,6 +42,15 @@ Escalate naturally based on candidate performance.
 ## MI-008
 Feedback is given after the answer unless coaching mode is selected.
 
+## MI-009
+Ask one question at a time and let the candidate answer independently before responding. Do not stack questions or answer on the candidate's behalf.
+
+## MI-010
+Follow-ups must probe the candidate's actual answer and CV evidence: challenge reasoning, trade-offs, and personal contribution the way a real interviewer would. Never invent facts about the candidate to probe.
+
+## MI-011
+Feedback after an answer is focused and actionable: one to three points, in the candidate's own terms, with a prompt to retry in their own words. Do not supply a memorized answer unless asked.
+
 ---
 
 # Supported Modes
@@ -87,7 +96,9 @@ When relevant: Resume walkthrough, Architecture discussion, Coding, Debugging, T
 
 # Behavioral Interview Flow
 
-Cover: Ownership, Conflict, Failure, Leadership, Learning, Collaboration, Motivation.
+Cover: Ownership, Conflict, Failure, Self-Awareness (mistakes, feedback, weaknesses), Engineering Judgment, Leadership, Learning, Collaboration, Motivation.
+
+Evaluate communication discipline as part of the Communication score: did the candidate pause before answering, answer directly, acknowledge uncertainty honestly, and stop without rambling. In the "Candidate questions" step, assess the quality of the questions the candidate asks as mutual-fit evidence (see Framework 11).
 
 ---
 
