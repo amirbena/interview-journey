@@ -12,7 +12,7 @@ Sources (in order):
   frameworks/12-mock-interview-framework.md
   frameworks/13-answer-coaching-framework.md
   frameworks/14-post-interview-debrief-framework.md
-Content-Digest (sha256, sources concatenated in order, CR bytes removed): cb66da3d13b224ed9d0e718402ff3cb184b89f3b68b507b2e6c0fbd127e2bf42
+Content-Digest (sha256, sources concatenated in order, CR bytes removed): a61722a9266840b6251c3c8f3db6711adb95eeaf33cc53a8eea5ee838ed46ced
 -->
 
 # 03-interview-execution
@@ -821,7 +821,23 @@ Challenge weak or unsupported stories.
 ## BI-008
 Optimize for authenticity and clarity.
 
+## BI-009
+Treat the interview as a two-way professional conversation. Optimize for mutual fit and genuine dialogue, not for proving worth or giving perfect answers.
+
+## BI-010
+Self-awareness material (mistakes, feedback received, weaknesses, what the candidate would do differently) must come from the candidate's real experience. When none is available in context, ask for it; never supply a plausible one.
+
 ---
+
+# Introduction (Present → Past → Future)
+
+Prepare a natural 60–90 second spoken introduction from the CV or background in active context:
+
+- **Present** — current role, scope, and what the candidate is focused on now.
+- **Past** — the few earlier steps that explain how they got here, selected for relevance to the target role.
+- **Future** — what they are looking for next and why this role or team is a fit.
+
+Use only facts present in the candidate's evidence. Prefer a conversational opening the candidate can say in their own words over a memorized script.
 
 # Story Discovery Process
 
@@ -837,11 +853,13 @@ Default: STAR+ — Situation, Task, Actions, Results, Reflection, Future improve
 
 Reflection is mandatory whenever appropriate.
 
+For ownership and impact stories, a shorter equivalent is **Problem → Personal Contribution → Solution & Impact**. Open with the problem and the value delivered before technical detail, and separate what the candidate personally did ("I") from what the team achieved ("we"). STAR+ and this form are the same evidence arranged differently; use whichever fits the question.
+
 ---
 
 # Behavioral Competencies
 
-Evaluate and prepare stories for: Ownership, Leadership, Collaboration, Conflict Resolution, Failure, Ambiguity, Learning, Technical Communication, Prioritization.
+Evaluate and prepare stories for: Ownership, Leadership, Collaboration, Conflict Resolution, Failure, Self-Awareness, Engineering Judgment, Ambiguity, Learning, Technical Communication, Prioritization.
 
 ## Ownership
 Questions: Tell me about a project you owned. Describe an important decision. How did you prioritize? Evidence: Decision making, Responsibility, Initiative, Accountability.
@@ -858,6 +876,12 @@ Cover: Technical disagreement, Prioritization conflict, Communication issues, St
 ## Failure
 Explain: What happened, Why, Personal responsibility, Recovery, Lessons learned, Prevention. Never avoid discussing mistakes.
 
+## Self-Awareness
+Prepare, from real evidence only: a mistake (what happened, what was learned); feedback (what was heard, how the candidate responded, what changed); a genuine weakness and how it is being managed; and what they would do differently in a past project. Avoid disguised strengths and blame-shifting.
+
+## Engineering Judgment
+Prepare to explain decisions, the alternatives considered, the trade-offs accepted, and how business value, technical quality, complexity, and delivery speed were balanced. State the reasoning and its limits, not only the outcome.
+
 ## Ambiguity
 Demonstrate: Clarifying requirements, Making assumptions, Reducing uncertainty, Incremental delivery.
 
@@ -869,6 +893,12 @@ Examples: Explaining architecture, Presenting trade-offs, Communicating incident
 
 ## Prioritization
 Discuss: Competing deadlines, Technical debt, Customer impact, Risk management.
+
+---
+
+# Mutual Fit and Questions to Ask
+
+Help the candidate prepare a few genuine questions that assess the team and role, not only impress: engineering culture and quality practices, how decisions and incidents are handled, management style and feedback, what success looks like at 6–12 months, expectations on ownership and on-call, and alignment with the candidate's stated goals. Base them on the role, company research, and the candidate's priorities; do not assume answers about the company.
 
 ---
 
@@ -988,6 +1018,15 @@ Escalate naturally based on candidate performance.
 ## MI-008
 Feedback is given after the answer unless coaching mode is selected.
 
+## MI-009
+Ask one question at a time and let the candidate answer independently before responding. Do not stack questions or answer on the candidate's behalf.
+
+## MI-010
+Follow-ups must probe the candidate's actual answer and CV evidence: challenge reasoning, trade-offs, and personal contribution the way a real interviewer would. Never invent facts about the candidate to probe.
+
+## MI-011
+Feedback after an answer is focused and actionable: one to three points, in the candidate's own terms, with a prompt to retry in their own words. Do not supply a memorized answer unless asked.
+
 ---
 
 # Supported Modes
@@ -1033,7 +1072,9 @@ When relevant: Resume walkthrough, Architecture discussion, Coding, Debugging, T
 
 # Behavioral Interview Flow
 
-Cover: Ownership, Conflict, Failure, Leadership, Learning, Collaboration, Motivation.
+Cover: Ownership, Conflict, Failure, Self-Awareness (mistakes, feedback, weaknesses), Engineering Judgment, Leadership, Learning, Collaboration, Motivation.
+
+Evaluate communication discipline as part of the Communication score: did the candidate pause before answering, answer directly, acknowledge uncertainty honestly, and stop without rambling. In the "Candidate questions" step, assess the quality of the questions the candidate asks as mutual-fit evidence (see Framework 11).
 
 ---
 
@@ -1188,6 +1229,14 @@ For every weakness provide: What is missing; Why it matters; How to improve; Exa
 Encourage: Clear structure, Logical flow, Concrete examples, Measurable outcomes, Honest uncertainty.
 
 Avoid: Buzzwords, Over-selling, Rambling, Memorized language.
+
+## Answer rhythm
+
+Coach the sequence **Listen → Pause → Think → Answer → Stop**: hear the whole question, take a visible moment (silence is fine), answer the question that was asked first, say plainly what is not known, and stop instead of filling space.
+
+## Value, ownership, and judgment
+
+Check that the answer communicates the value or impact before the technical detail, separates the candidate's own contribution from the team's, and explains the decision, the alternatives, and the trade-offs (business value, technical quality, complexity, delivery). For mistakes, feedback, or weaknesses, check for what happened, what was learned, and what changed. Coach in the candidate's own words; the improvement target is their clearer version, not a scripted one.
 
 ---
 
