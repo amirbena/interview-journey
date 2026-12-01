@@ -3,6 +3,12 @@
 Released versions are summarized here by the release automation from merged
 pull requests. See [`policies/release-and-changelog.md`](policies/release-and-changelog.md).
 
+## 1.2.0 - 2026-12-01
+
+### Features
+
+- strengthen conversational interview coaching
+
 ## 1.1.0 - 2026-10-16
 
 ### Features
